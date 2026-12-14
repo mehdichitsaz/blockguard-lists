@@ -1,7 +1,7 @@
 {
-  "version": 20261213,
-  "generated": "2026-12-13T11:54:14.873262+00:00",
-  "total_domains": 520665,
+  "version": 20261214,
+  "generated": "2026-12-14T03:21:38.099495+00:00",
+  "total_domains": 522410,
   "sources_count": 19,
   "lists": [
     {
@@ -9,7 +9,7 @@
       "name": "BlockGuard Unified",
       "url": "https://raw.githubusercontent.com/mehdichitsaz/blockguard-lists/main/lists/unified-domains.txt",
       "description": "Auto-generated from 19 sources including uBlock Origin, EasyList, AdGuard, and more",
-      "domainCount": 520665,
+      "domainCount": 522410,
       "isEnabled": true
     }
   ],
@@ -21,17 +21,17 @@
     "ublock-unbreak": 188,
     "ublock-annoyances-general": 0,
     "ublock-annoyances-cookies": 7,
-    "easylist": 52289,
-    "easyprivacy": 47693,
-    "adguard-base": 203076,
-    "adguard-annoyances": 1091,
+    "easylist": 52476,
+    "easyprivacy": 47702,
+    "adguard-base": 203285,
+    "adguard-annoyances": 1092,
     "adguard-mobile": 1028,
-    "steven-black": 87677,
-    "peter-lowe": 3574,
-    "oisd-big": 213721,
+    "steven-black": 90752,
+    "peter-lowe": 3581,
+    "oisd-big": 214068,
     "hagezi-pro": 0,
-    "urlhaus": 2544,
-    "phishing-army": 149682,
-    "firstparty-trackers": 15159
+    "urlhaus": 2559,
+    "phishing-army": 149648,
+    "firstparty-trackers": 15123
   }
 }
